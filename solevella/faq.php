@@ -1,0 +1,5 @@
+<?php $title='Frequently'; require 'includes/header.php'; ?>
+<section class="wrap text"><h1>Frequently asked questions</h1>
+<details><summary>Do I pay on this website?</summary><p>No. Sending a request takes no payment and collects no card details.</p></details><details><summary>Is my order confirmed right away?</summary><p>No. It is confirmed only after we email availability and the total and you accept.</p></details><details><summary>What sizes are listed?</summary><p>US sizes, shown on each product. Email us if you are between sizes.</p></details><details><summary>How much is shipping?</summary><p>We quote shipping and any sales tax in our email before payment.</p></details><details><summary>When will my shoes arrive?</summary><p>We give an estimated date with your quote.</p></details><details><summary>Can I change or cancel?</summary><p>Yes, at no cost before you pay. Email us your reference.</p></details>
+<p>Contact: <a href="mailto:<?=e(BUSINESS_EMAIL)?>"><?=e(BUSINESS_EMAIL)?></a></p></section>
+<?php require 'includes/footer.php';
